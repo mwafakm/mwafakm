@@ -67,11 +67,40 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
+## ⚔️ Arsenal & More Builds
+
+<div align="center">
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+
+</div>
+
+- 🖧 **Network Design & Security Automation Labs** — multi-router topologies in Cisco Packet Tracer (VLANs, DHCP, static/dynamic routing), Wireshark traffic analysis, Python log automation.
+- 🔐 **Automated Access Control Script** — Python automation for allowlist and restricted-IP records, tested against sample logs.
+- 🕵️ **Cybersecurity & OSINT Research Guide** — social-engineering vectors, OSINT workflows, operational-security countermeasures.
+- ✋ **Hand Gesture Detection (TinyML)** — custom dataset, FOMO/MobileNet model, real-time webcam classification with Edge Impulse.
+- 🏟️ **Workshops & Summits** — Syria Cyber Shield Summit 2026 (PCI DSS compliance workshop) · Modern Cyber Threats Seminar 2026.
+- ⭐ **Featured credentials** — NAITS · Google Cybersecurity · Cisco SOC & Networking Academy → [all certificates with images & verification](https://github.com/mwafakm/certificates)
+
+<img src="assets/divider.svg" width="100%"/>
+
 ## ⬢ Education, Languages & Connect
 
 <div align="center">
 
-<a href="https://github.com/mwafakm/certificates"><img src="assets/cards/education.svg" alt="BAIT, Information Systems and Data Networks specialization, SVU. Verified certificates in the certificates repository." width="49%"/></a>
+<a href="https://github.com/mwafakm/certificates"><img src="assets/cards/education.svg" alt="BAIT ISDN at SVU. Featured certificates: NAITS, Google Cybersecurity, Cisco SOC and Networking Academy." width="49%"/></a>
 <img src="assets/cards/languages.svg" alt="Languages: Arabic native, English professional working proficiency" width="49%"/>
 
 <a href="https://mwafakm.github.io"><img src="assets/cards/connect-portfolio.svg" alt="Portfolio — mwafakm.github.io" width="24%"/></a>

@@ -28,7 +28,10 @@ reproducible reports.
   alert triage and escalation
 - **Systems & Networks:** Linux and Windows administration, TCP/IP networking,
   VMware virtualization and lab network design
-- **Development:** Python, Bash, JavaScript, HTML/CSS, SQL, Git
+- **Security Tools:** Wireshark, Nmap, Zenmap, tcpdump, Metasploit,
+  Cisco Packet Tracer, PowerShell, VMware, VirtualBox
+- **Development:** Python, Bash, PowerShell, JavaScript, HTML/CSS, SQL, Git,
+  C++, C#, PHP, Dart/Flutter, WordPress
 
 ## Selected Projects
 
@@ -43,6 +46,15 @@ reproducible reports.
   https://github.com/mwafakm/lab-soc-homelab
 - **FlixVar** — web development practice and client-facing site.
   https://flixvar.com
+- **Network Design & Security Automation Labs** — multi-router/switched
+  topologies in Cisco Packet Tracer (VLANs, DHCP, static/dynamic routing),
+  Wireshark packet analysis, Python log-parsing automation.
+- **Automated Access Control Script (Python)** — automates allowlist and
+  restricted-IP record updates; tested against sample log files.
+- **Cybersecurity & OSINT Research Guide** — social-engineering vectors,
+  OSINT workflows, operational-security countermeasures.
+- **Hand Gesture Detection (TinyML)** — custom annotated dataset, FOMO/
+  MobileNet model, real-time webcam classification via Edge Impulse.
 
 ## Education
 
@@ -50,8 +62,27 @@ reproducible reports.
 
 ## Certificates
 
-Verified certificates are maintained at
-https://github.com/mwafakm/certificates
+Featured credentials (images and verification at
+https://github.com/mwafakm/certificates):
+
+- **NAITS** — "The Human Element in Cybersecurity" attendance certificate,
+  15 hours, National Authority for IT Services (Sep 2026)
+- **Google Cybersecurity Professional Certificate** (Oct 2026) —
+  https://coursera.org/verify/professional-cert/IPDRF2TT0ZU7
+- **Cisco Cybersecurity Operations Fundamentals (SOC)** specialization
+  (Oct 2026) — https://coursera.org/verify/specialization/6L6PFOD4MB2I
+- **Cisco Networking Academy** — Networking Basics; Introduction to
+  Cybersecurity; Networking Devices and Initial Configuration;
+  Endpoint Security (2026)
+- **IBM Cybersecurity Analyst Professional Certificate**
+- AI Essentials 2026 (Canva Design School); AI Design from Zero 2026 (Forsa)
+
+## Workshops & Summits
+
+- **Syria Cyber Shield Summit 2026** — summit sessions and PCI DSS
+  compliance workshop (Aug 2026)
+- **Modern Cyber Threats Seminar** — emerging threat vectors and defense
+  strategies (Jul 2026)
 
 ## Languages
 
