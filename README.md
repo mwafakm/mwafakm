@@ -47,11 +47,12 @@
 <div align="center">
 
 <a href="https://github.com/mwafakm/tool-df-toolkit"><img src="assets/cards/project-df-toolkit.svg" alt="tool-df-toolkit — Python forensics CLI" width="49%"/></a>
+<a href="https://github.com/mwafakm/tool-evtx-analyzer"><img src="assets/cards/project-evtx-analyzer.svg" alt="tool-evtx-analyzer — Windows EVTX security event analyzer" width="49%"/></a>
 <a href="https://github.com/mwafakm/tool-log-analyzer"><img src="assets/cards/project-log-analyzer.svg" alt="tool-log-analyzer — auth log analyzer" width="49%"/></a>
 <a href="https://github.com/mwafakm/lab-soc-homelab"><img src="assets/cards/project-soc-homelab.svg" alt="lab-soc-homelab — Wazuh SOC home lab" width="49%"/></a>
 <a href="https://mwafakm.github.io"><img src="assets/cards/project-portfolio.svg" alt="mwafakm.github.io — animated portfolio" width="49%"/></a>
 <a href="https://github.com/mwafakm/certificates"><img src="assets/cards/project-certificates.svg" alt="certificates — education and verified certificates" width="49%"/></a>
-<a href="https://github.com/mwafakm/python-learning"><img src="assets/cards/project-python.svg" alt="python-learning — Python foundations and practice" width="49%"/></a>
+<a href="https://github.com/mwafakm/python-learning"><img src="assets/cards/project-python.svg" alt="python-learning — Python for Security exercises and mini tools" width="49%"/></a>
 
 </div>
 

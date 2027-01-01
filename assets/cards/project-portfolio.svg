@@ -17,7 +17,7 @@
 <path d="M14 34 V16 Q14 14 16 14 H34"/><path d="M546 14 H564 Q566 14 566 16 V34"/>
 <path d="M566 228 V246 Q566 248 564 248 H546"/><path d="M34 248 H16 Q14 248 14 246 V228"/></g>
 <circle cx="30" cy="38" r="5" fill="#7c4dff"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
-<text x="46" y="43" font-family="'Consolas','Courier New',monospace" font-size="13" letter-spacing="3" fill="#7c4dff">FEATURED PROJECT // 04</text>
+<text x="46" y="43" font-family="'Consolas','Courier New',monospace" font-size="13" letter-spacing="3" fill="#7c4dff">FEATURED PROJECT // 05</text>
 
 <text x="534" y="86" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="15" fill="#7c4dff">OPEN REPO -&gt;</text>
 <circle cx="34" cy="80" r="6" fill="#7c4dff"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" begin="0.75s" repeatCount="indefinite"/></circle>
