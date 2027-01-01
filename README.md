@@ -115,3 +115,16 @@
 `Build → Detect → Investigate → Prove → Repeat`
 
 </div>
+
+<details>
+<summary>🔎 Skills & keywords (text index)</summary>
+
+Digital Forensics · Incident Response · SOC Monitoring · Penetration Testing ·
+DFIR · Threat Hunting · Log Analysis · Windows Event Logs (EVTX) · Sigma Rules ·
+Wazuh SIEM · Wireshark · Nmap · Metasploit · Cisco Packet Tracer · Python ·
+Bash · PowerShell · Linux · Windows Administration · JavaScript · SQL · C++ ·
+C# · PHP · Dart · Flutter · WordPress · VMware · VirtualBox · OSINT ·
+Network Security · Hashing & Integrity Verification · Timeline Analysis ·
+Chain of Custody · Malware Triage · Detection Engineering
+
+</details>
