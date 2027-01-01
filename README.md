@@ -91,7 +91,7 @@
 - 🔐 **Automated Access Control Script** — Python automation for allowlist and restricted-IP records, tested against sample logs.
 - 🕵️ **Cybersecurity & OSINT Research Guide** — social-engineering vectors, OSINT workflows, operational-security countermeasures.
 - ✋ **Hand Gesture Detection (TinyML)** — custom dataset, FOMO/MobileNet model, real-time webcam classification with Edge Impulse.
-- 🏟️ **Workshops & Summits** — Syria Cyber Shield Summit 2026 (PCI DSS compliance workshop) · Modern Cyber Threats Seminar 2026.
+- 🎤 **Seminars, Exhibitions & Workshops** — FORTIX Syria & TEXPO 2026 exhibitions · Ministry of Administrative Development cyber-security seminars (2026) · Syria Cyber Shield Summit (PCI DSS workshop) · Modern Cyber Threats Seminar → [full list](https://github.com/mwafakm/certificates)
 - ⭐ **Featured credentials** — NAITS · Google Cybersecurity · Cisco SOC & Networking Academy → [all certificates with images & verification](https://github.com/mwafakm/certificates)
 
 <img src="assets/divider.svg" width="100%"/>

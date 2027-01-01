@@ -77,8 +77,14 @@ https://github.com/mwafakm/certificates):
 - **IBM Cybersecurity Analyst Professional Certificate**
 - AI Essentials 2026 (Canva Design School); AI Design from Zero 2026 (Forsa)
 
-## Workshops & Summits
+## Seminars, Exhibitions & Workshops
 
+- **«الثقافة السيبرانية والسلامة الرقمية الحكومية»** — Ministry of
+  Administrative Development, Capacity Building Directorate (2 Nov 2026)
+- **«أمن المعلومات في مواجهة التهديدات السيبرانية الحديثة»** — Capacity
+  Building Directorate, Ministry of Administrative Development (29 Jul 2026)
+- **FORTIX Syria 2026** — traditional security and safety exhibition
+- **TEXPO 2026** — International Technology & Innovation Exhibition
 - **Syria Cyber Shield Summit 2026** — summit sessions and PCI DSS
   compliance workshop (Aug 2026)
 - **Modern Cyber Threats Seminar** — emerging threat vectors and defense
