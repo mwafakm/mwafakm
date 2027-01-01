@@ -53,6 +53,7 @@
 <a href="https://mwafakm.github.io"><img src="assets/cards/project-portfolio.svg" alt="mwafakm.github.io — animated portfolio" width="49%"/></a>
 <a href="https://github.com/mwafakm/certificates"><img src="assets/cards/project-certificates.svg" alt="certificates — education and verified certificates" width="49%"/></a>
 <a href="https://github.com/mwafakm/python-learning"><img src="assets/cards/project-python.svg" alt="python-learning — Python for Security exercises and mini tools" width="49%"/></a>
+<a href="https://github.com/mwafakm/tool-windows-toolkit"><img src="assets/cards/project-windows-toolkit.svg" alt="tool-windows-toolkit — 11 practical Windows tools in double-click .bat files" width="49%"/></a>
 
 </div>
 
