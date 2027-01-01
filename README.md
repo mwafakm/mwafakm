@@ -69,7 +69,7 @@
 | 📡 [**lab-soc-homelab**](https://github.com/mwafakm/lab-soc-homelab) | Documented SOC home lab: Wazuh on VMware, network design, Sigma detection rules, and lab reports. |
 | 🌐 [**mwafakm.github.io**](https://mwafakm.github.io) | This profile as a living portfolio site — animated, interactive, always current. |
 | 🎓 [**certificates**](https://github.com/mwafakm/certificates) | Education and verified certificates, kept current and verifiable. |
-| 🐍 [**pythone**](https://github.com/mwafakm/pythone) | Python foundations and practice projects: OOP, loops, data structures, and small builds. |
+| 🐍 [**python-learning**](https://github.com/mwafakm/python-learning) | Python foundations and practice projects: OOP, loops, data structures, and small builds. |
 
 ## 🧪 Labs & Reports
 
