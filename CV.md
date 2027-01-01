@@ -79,6 +79,9 @@ https://github.com/mwafakm/certificates):
 
 ## Seminars, Exhibitions & Workshops
 
+- **«من رصد البصمة الرقمية إلى الاستخبارات: تحويل الآثار الرقمية إلى قرارات
+  أمنية»** — awareness lecture at the FORTEX International Exhibition
+  (1 Nov 2026)
 - **«الثقافة السيبرانية والسلامة الرقمية الحكومية»** — Ministry of
   Administrative Development, Capacity Building Directorate (2 Nov 2026)
 - **«أمن المعلومات في مواجهة التهديدات السيبرانية الحديثة»** — Capacity
